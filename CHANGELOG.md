@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.38.5] - 2026-12-15
+
+### Features
+
+* Update CKEditor to version 49.3.0 ([0684663](https://github.com/Mati365/ckeditor5-rails/commit/0684663fdc1a1d0e49c4b7e61c087a4865793442))
+
 ## [1.38.4] - 2026-12-08
 
 ### Features
