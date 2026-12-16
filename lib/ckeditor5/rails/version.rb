@@ -2,8 +2,8 @@
 
 module CKEditor5
   module Rails
-    VERSION = '1.38.5'
+    VERSION = '1.38.6'
 
-    DEFAULT_CKEDITOR_VERSION = '49.3.0'
+    DEFAULT_CKEDITOR_VERSION = '49.3.1'
   end
 end
